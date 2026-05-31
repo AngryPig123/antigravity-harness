@@ -1,0 +1,23 @@
+{
+  "name": "antigravity-harness",
+  "description": "The team-architecture factory for Antigravity CLI — a meta-skill that turns a domain description into a subagent team and the skills they use, utilizing define_subagent, invoke_subagent, and state-serialization rules.",
+  "version": "1.2.0",
+  "author": {
+    "name": "robin",
+    "url": "https://github.com/revfactory"
+  },
+  "homepage": "https://github.com/revfactory/harness",
+  "repository": "https://github.com/revfactory/harness",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harness",
+    "antigravity",
+    "antigravity-harness",
+    "team-architecture-factory",
+    "subagent",
+    "mcp",
+    "orchestration",
+    "reactive-wakeup",
+    "state-serialization"
+  ]
+}
